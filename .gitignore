@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+
+# Pytest кэш (только кэш, не отчёт!)
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
